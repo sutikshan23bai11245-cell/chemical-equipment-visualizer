@@ -1,0 +1,21 @@
+Equipment Name,Type,Flowrate,Pressure,Temperature
+Reactor-A1,Reactor,150.5,25.3,85.2
+Heat Exchanger-B2,Heat Exchanger,200.8,30.5,120.5
+Pump-C3,Pump,180.2,40.2,60.3
+Distillation Column-D4,Distillation Column,220.6,35.8,95.7
+Compressor-E5,Compressor,190.4,45.1,75.4
+Reactor-A2,Reactor,155.3,26.1,87.5
+Heat Exchanger-B3,Heat Exchanger,205.1,31.2,118.3
+Pump-C4,Pump,175.8,38.9,62.1
+Distillation Column-D5,Distillation Column,215.3,34.5,98.2
+Compressor-E6,Compressor,195.7,43.8,78.9
+Reactor-A3,Reactor,148.9,24.8,83.6
+Heat Exchanger-B4,Heat Exchanger,198.5,29.7,122.1
+Pump-C5,Pump,182.6,41.3,59.8
+Distillation Column-D6,Distillation Column,225.4,36.2,94.5
+Compressor-E7,Compressor,188.3,44.5,76.2
+Reactor-A4,Reactor,152.1,25.9,86.8
+Heat Exchanger-B5,Heat Exchanger,202.9,30.8,119.7
+Pump-C6,Pump,177.4,39.6,61.5
+Distillation Column-D7,Distillation Column,218.7,35.1,96.3
+Compressor-E8,Compressor,192.8,42.7,77.6
